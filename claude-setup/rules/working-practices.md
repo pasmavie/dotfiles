@@ -27,3 +27,13 @@
   knowledge precious because it prevents re-encountering the same issues.
 - Default to preserving it: offer to keep the file (renamed or cleaned) or migrate the
   useful parts into a README or other permanent doc. Prefer preservation over tidiness.
+
+## What goes into memory
+
+- Do not save a memory note for the state of a task, a PR, a review or an experiment,
+  and do not save past decisions of a project as memory.
+- What a later session really needs goes into the `CLAUDE.md` or `AGENTS.md` of the
+  project folder, in the repository. A team file needs a PR.
+- Memory is for the user's preferences and for facts about the machine and access.
+- Never add dated progress to a line of `MEMORY.md`. Handover between sessions of one
+  task goes into a start prompt in `~/.claude/plans/`.
